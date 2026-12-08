@@ -1,6 +1,4 @@
-﻿#include <iostream>
-#include <stdlib.h>
-#include <time.h>
+﻿bla bla bla
 
 int wymiar;
 
