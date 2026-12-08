@@ -1,1 +1,1 @@
-przeczytaj mnie
+read
